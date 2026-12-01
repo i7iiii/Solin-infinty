@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ku" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080b0d">
+<title>Solin — حەتا بێکۆتایی</title>
+<style>
+:root{--ink:#e8eee9;--muted:#a5b2ad;--line:#ffffff24}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#080b0d}
+body{margin:0;background:#080b0d;color:var(--ink);font-family:Tahoma,Arial,sans-serif;overflow-x:hidden}
+.hero{height:100svh;min-height:620px;position:relative;overflow:hidden;background:#080b0d}
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,8,9,.24),transparent 24%,transparent 65%,#080b0d 100%);pointer-events:none}
+.topline{position:absolute;z-index:2;top:calc(env(safe-area-inset-top) + 22px);left:22px;right:22px;display:flex;justify-content:space-between;align-items:center;direction:ltr;font:10px/1.4 ui-monospace,monospace;letter-spacing:2.4px;color:#e1e9e3b8}
+.live{display:flex;align-items:center;gap:8px}.dot{width:5px;height:5px;border-radius:50%;background:#d9e8d7;box-shadow:0 0 10px #d9e8d7;animation:blink 2s infinite}
+.hero-copy{position:absolute;z-index:2;bottom:calc(env(safe-area-inset-bottom) + 42px);left:20px;right:20px;text-align:center;text-shadow:0 2px 18px #000}
+.eyebrow{font:10px ui-monospace,monospace;letter-spacing:4px;color:#d9e6dc;margin-bottom:12px}
+h1{font-size:clamp(43px,12vw,76px);font-weight:300;letter-spacing:1px;margin:0;color:#f1f5ef}
+.hero-copy p{font-size:15px;line-height:2.1;color:#e0e8e1;margin:8px auto 18px;max-width:420px}
+.scroll{display:inline-flex;gap:10px;align-items:center;color:#c3d0c8;font:9px ui-monospace,monospace;letter-spacing:2px;text-decoration:none}
+.scroll i{width:24px;height:1px;background:#c3d0c8;display:inline-block}
+.scene-meta{position:absolute;z-index:2;left:18px;bottom:18px;direction:ltr;color:#d5dfd655;font:8px ui-monospace,monospace;letter-spacing:1px}
+.content{max-width:760px;margin:auto;padding:82px 22px 90px;text-align:center}
+.kicker{font:10px ui-monospace,monospace;letter-spacing:3px;color:#9eb5a7}
+h2{font-weight:400;font-size:clamp(25px,7vw,36px);margin:13px 0 16px}
+.copy{font-size:15px;line-height:2.25;color:#c6d0c9;max-width:540px;margin:0 auto}
+.note{margin:36px auto 0;padding:28px 20px;border:1px solid var(--line);background:linear-gradient(145deg,#111a17,#0a0f0e);max-width:560px}
+.note p{white-space:pre-line;line-height:2.35;color:#dce5de;margin:0;font-size:14px}
+.heart-wrap{padding:74px 18px 30px;text-align:center}
+#heart{width:min(88vw,420px);height:auto;display:block;margin:24px auto 8px}
+.heart-caption{font:9px ui-monospace,monospace;letter-spacing:2px;color:#85968c}
+.footer{padding:30px 18px 48px;text-align:center;color:#75857c;font:9px ui-monospace,monospace;letter-spacing:3px}
+button{font:inherit}
+@keyframes blink{50%{opacity:.25}}
+@media(min-width:700px){.hero{height:100svh}.hero-copy{bottom:58px}.hero-copy p{font-size:17px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="home">
+<canvas id="scene" aria-label="A living ASCII landscape with a tree, lake and a swing"></canvas>
+<div class="topline"><span class="live"><b class="dot"></b> A SMALL WORLD FOR YOU</span><span>EST. ♡ ALWAYS</span></div>
+<div class="hero-copy">
+<div class="eyebrow">IN EVERY SEASON · IN EVERY VERSION</div>
+<h1>Solin</h1>
+<p>لە هەموو وەرزێکدا، دڵم هەر تۆ هەڵدەبژێرێت.<br>تۆ جوانترین بەشی چیرۆکەکەمی. 🤍</p>
+<a class="scroll" href="#letter"><i></i> SCROLL INTO OUR LITTLE WORLD <i></i></a>
+</div>
+<div class="scene-meta" id="seasonLabel">SEASON_01 / AUTUMN · 30 FPS</div>
+</section>
+
+<section class="content" id="letter">
+<div class="kicker">A NOTE, WRITTEN ONLY FOR YOU</div>
+<h2>بۆ تۆ، سۆلین</h2>
+<p class="copy">هەندێک شت بە وشە تەواو نابن؛ وەک ئەو هەستەی کە بە بینینی تۆ لە دڵمدا دروست دەبێت.</p>
+<div class="note"><p>سۆلین گیانم… 🤍
+
+وەک وەرزەکان دەگۆڕێن، هەموو شتێک دەگۆڕێت؛
+بەڵام ئەو شوێنەی تۆ لە دڵمی، هەرگیز ناگۆڕێت.
+
+ئەگەر هەموو دونیا بێدەنگ بێت،
+هێشتا دڵم بە ناوی تۆ دەدوێت.
+
+خۆشم دەوێیت، لە هەموو وەرزێکدا… ♾</p></div>
+</section>
+
+<section class="heart-wrap">
+<div class="kicker">ONE HEART · ONE NAME</div>
+<canvas id="heart" aria-label="A heart made from tiny characters"></canvas>
+<div class="heart-caption">S O L I N · ALWAYS</div>
+</section>
+<div class="footer">BUILT LINE BY LINE · KEPT FOREVER</div>
+</main>
+<script>
+(()=>{
+const canvas=document.getElementById('scene'),ctx=canvas.getContext('2d',{alpha:false});
+const off=document.createElement('canvas'),o=off.getContext('2d');
+let W=0,H=0,dpr=1,frame=0,last=0,season=0;
+const seasons=[
+ {name:'AUTUMN',sky:['#152b2c','#4b5949','#b45a32'],water:'#28656a',land:'#7b793c',leaf:['#b64b24','#d78b37','#e6b34e'],snow:0},
+ {name:'WINTER',sky:['#182d3b','#617c89','#a6b9bc'],water:'#345c69',land:'#c3d1ce',leaf:['#647b77','#8b9b95','#b9c4bd'],snow:.8},
+ {name:'SPRING',sky:['#173b3b','#5c9a83','#d1c98a'],water:'#278b83',land:'#8aaf51',leaf:['#76a84c','#a9c96b','#d0d889'],snow:0},
+ {name:'SUMMER',sky:['#142e39','#3f8b87','#e0bd72'],water:'#1f777c',land:'#647b36',leaf:['#426d35','#709b3c','#a4b94c'],snow:0}
+];
+function resize(){
+ const r=canvas.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,1.5);
+ canvas.width=Math.round(r.width*dpr);canvas.height=Math.round(r.height*dpr);
+ W=canvas.width;H=canvas.height;
+ off.width=300;off.height=Math.max(440,Math.round(300*H/W));draw();
+}
+function pathBranch(g,x1,y1,cx,cy,x2,y2,width,col){
+ g.beginPath();g.moveTo(x1,y1);g.quadraticCurveTo(cx,cy,x2,y2);g.lineWidth=width;g.strokeStyle=col;g.lineCap='round';g.stroke();
+}
+function drawScene(t){
+ const s=seasons[season],w=off.width,h=off.height,g=o;
+ let sky=g.createLinearGradient(0,0,0,h);sky.addColorStop(0,s.sky[0]);sky.addColorStop(.55,s.sky[1]);sky.addColorStop(1,s.sky[2]);
+ g.fillStyle=sky;g.fillRect(0,0,w,h);
+ // distant light and atmospheric haze
+ const glow=g.createRadialGradient(95,245,2,95,245,125);glow.addColorStop(0,'rgba(223,235,202,.62)');glow.addColorStop(1,'rgba(223,235,202,0)');
+ g.fillStyle=glow;g.fillRect(0,100,w,300);
+ // far shore
+ g.fillStyle=s.land;g.beginPath();g.moveTo(0,h*.58);g.quadraticCurveTo(90,h*.52,155,h*.59);g.quadraticCurveTo(235,h*.54,w,h*.57);g.lineTo(w,h);g.lineTo(0,h);g.fill();
+ // lake
+ g.fillStyle=s.water;g.fillRect(0,h*.60,w,h*.26);
+ for(let i=0;i<75;i++){let y=h*.62+(i%25)*h*.009,x=(i*47+(t*.012*(i%3+1)))%w;
+ g.strokeStyle=`rgba(210,235,220,${.08+(i%5)*.025})`;g.lineWidth=.7;g.beginPath();g.moveTo(x,y);g.lineTo(x+8+(i%13),y);g.stroke()}
+ // ground and foreground
+ g.fillStyle=s.land;g.beginPath();g.moveTo(0,h*.86);g.quadraticCurveTo(70,h*.82,130,h*.9);g.quadraticCurveTo(225,h*.83,w,h*.88);g.lineTo(w,h);g.lineTo(0,h);g.fill();
+ // large tree trunk at right and arching limb
+ pathBranch(g,275,h*.94,270,h*.55,270,h*.12,18,'#18201b');
+ pathBranch(g,270,h*.25,205,h*.08,70,h*.16,10,'#1a241e');
+ pathBranch(g,250,h*.22,210,h*.03,155,h*.04,7,'#1b261f');
+ pathBranch(g,220,h*.13,165,h*.02,112,h*.09,5,'#1a241e');
+ pathBranch(g,270,h*.31,225,h*.25,190,h*.34,5,'#1b251f');
+ pathBranch(g,275,h*.32,290,h*.2,300,h*.14,4,'#1a241e');
+ // leaf canopy, clustered along branch
+ for(let i=0;i<170;i++){
+  let x=34+((i*71)%245), y=h*(.055+((i*29)%100)/100*.20);
+  let dx=x-175,dy=y-h*.12;
+  if((dx*dx)/(145*145)+(dy*dy)/(h*.18*h*.18)>1.15)continue;
+  const col=s.leaf[i%s.leaf.length],rad=2.5+(i%5)*1.15;
+  g.fillStyle=col;g.globalAlpha=.48+(i%4)*.11;g.beginPath();g.arc(x+Math.sin(t*.0005+i)*2,y+Math.cos(t*.0007+i)*2,rad,0,Math.PI*2);g.fill();g.globalAlpha=1;
+ }
+ // hanging swing under the tree
+ const sway=Math.sin(t*.0007)*5;
+ g.strokeStyle='#282b25';g.lineWidth=1.6;g.beginPath();g.moveTo(205,h*.18);g.lineTo(211+sway,h*.52);g.moveTo(238,h*.16);g.lineTo(232+sway,h*.52);g.stroke();
+ g.strokeStyle='#c2a66f';g.lineWidth=3;g.beginPath();g.moveTo(207+sway,h*.52);g.quadraticCurveTo(222+sway,h*.535,236+sway,h*.52);g.stroke();
+ // tiny highlights on the swing
+ g.fillStyle='rgba(241,218,160,.65)';g.fillRect(214+sway,h*.515,3,2);
+ // seasonal snow or drifting pollen
+ if(s.snow){for(let i=0;i<110;i++){let x=(i*83+t*.008*(i%4+1))%w,y=(i*47+t*.012*(i%3+1))%h;g.fillStyle=`rgba(235,245,244,${.35+(i%4)*.12})`;g.fillRect(x,y,1.5,1.5)}}
+ else {for(let i=0;i<32;i++){let x=(i*97+t*.006*(i%3+1))%w,y=(i*61+t*.009)%h;g.fillStyle=`rgba(229,225,168,${.18+(i%3)*.1})`;g.fillRect(x,y,1.2,1.2)}}
+}
+const glyphs=' .,:;·-=+*xX#%@01{}[]/\\';
+function render(t){
+ drawScene(t);
+ const cw=off.width,ch=off.height,step=3.1;
+ const im=o.getImageData(0,0,cw,ch).data;
+ ctx.fillStyle='#080b0d';ctx.fillRect(0,0,W,H);
+ const sx=W/cw,sy=H/ch,cell=step;
+ ctx.font=`${Math.max(3.4,step*1.12*sx)}px monospace`;ctx.textAlign='center';ctx.textBaseline='middle';
+ for(let y=0;y<ch;y+=step){
+  for(let x=0;x<cw;x+=step){
+   const k=(Math.floor(y)*cw+Math.floor(x))*4,r=im[k],gg=im[k+1],b=im[k+2],a=im[k+3];
+   const lum=(r*.24+gg*.65+b*.11)/255;
+   const idx=Math.max(0,Math.min(glyphs.length-1,Math.floor(lum*(glyphs.length-1))));
+   const n=Math.sin(x*12.9898+y*78.233)*43758.5453;const jitter=n-Math.floor(n);
+   ctx.fillStyle=`rgba(${r},${gg},${b},${.55+jitter*.42})`;
+   ctx.fillText(glyphs[idx],(x+step*.5)*sx,(y+step*.5)*sy);
+  }
+ }
+ // subtle scanlines and edge vignette
+ ctx.fillStyle='rgba(3,7,8,.13)';
+ for(let y=0;y<H;y+=Math.max(3,4*dpr))ctx.fillRect(0,y,W,1);
+ const vg=ctx.createRadialGradient(W*.5,H*.48,W*.12,W*.5,H*.48,W*.72);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.5)');ctx.fillStyle=vg;ctx.fillRect(0,0,W,H);
+}
+function loop(ts){
+ if(ts-last>48){last=ts;frame++;render(ts)}
+ requestAnimationFrame(loop);
+}
+const label=document.getElementById('seasonLabel');
+function setSeason(){season=(season+1)%seasons.length;label.textContent=`SEASON_0${season+1} / ${seasons[season].name} · LIVE RENDER`}
+setInterval(setSeason,11500);
+window.addEventListener('resize',resize,{passive:true});resize();requestAnimationFrame(loop);
+})();
+
+// A quiet heart made of typographic pixels.
+(()=>{
+ const c=document.getElementById('heart'),x=c.getContext('2d');
+ const words=['Solin','I love you','خۆشم دەوێیت','Je t’aime','Te amo','سۆلین','∞'];
+ function draw(){
+  const w=Math.min(innerWidth*.88,420),h=w*.72,d=Math.min(devicePixelRatio||1,2);
+  c.width=w*d;c.height=h*d;c.style.width=w+'px';c.style.height=h+'px';x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);
+  const cols=39,rows=25,dx=w/cols,dy=h/rows;let n=0;
+  for(let r=0;r<rows;r++)for(let q=0;q<cols;q++){
+   let xx=(q/(cols-1)-.5)*2,yy=(.5-r/(rows-1))*2;
+   if((xx*xx+yy*yy-1)**3-xx*xx*yy*yy*yy<=0){
+    x.font=`${Math.max(6,dx*.65)}px monospace`;x.textAlign='center';x.textBaseline='middle';
+    x.fillStyle=`rgba(${205+(n%3)*12},${218+(n%4)*5},${205+(n%5)*4},${.65+(n%4)*.08})`;
+    x.fillText(words[n++%words.length],q*dx+dx/2,r*dy+dy/2,dx*2.2);
+   }
+  }
+ }
+ draw();addEventListener('resize',draw);
+})();
+</script>
+</body>
+</html>
